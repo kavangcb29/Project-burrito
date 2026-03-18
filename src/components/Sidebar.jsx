@@ -23,7 +23,7 @@ export default function Sidebar() {
     <div className="w-20 md:w-64 bg-slate-900 text-slate-100 h-screen flex flex-col justify-between shrink-0">
       <div>
         <div className="p-4 flex items-center justify-center md:justify-start">
-          <span className="text-brand-500 font-bold text-2xl hidden md:block">BurritoPOS</span>
+          <span className="text-brand-500 font-bold text-2xl hidden md:block">Project burrito</span>
           <span className="text-brand-500 font-bold text-2xl md:hidden">BP</span>
         </div>
         <nav className="mt-8 flex flex-col gap-2 px-2">

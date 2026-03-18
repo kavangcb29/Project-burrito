@@ -4,7 +4,7 @@ import { Building2, Key, Mail, DollarSign } from 'lucide-react';
 
 export default function Settings() {
   const [session, setSession] = useState(null);
-  const [siteName, setSiteName] = useState(localStorage.getItem('pos_site_name') || 'Burrito & Nachos POS');
+  const [siteName, setSiteName] = useState(localStorage.getItem('pos_site_name') || 'Project burrito');
   const [currency, setCurrency] = useState(localStorage.getItem('pos_currency') || '₹');
 
   const [email, setEmail] = useState('');
