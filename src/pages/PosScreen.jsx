@@ -147,7 +147,7 @@ export default function PosScreen() {
         order_id: orderData.id,
         menu_item_id: item.id,
         quantity: item.qty,
-        item_price: item.price,
+        unit_price: item.price,
         subtotal: item.price * item.qty
       }));
 
