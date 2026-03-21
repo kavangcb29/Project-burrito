@@ -20,7 +20,7 @@ export default function Customers() {
         .select(`
           id,
           name,
-          phone_number,
+          phone,
           created_at,
           orders (
             id,
@@ -67,7 +67,7 @@ export default function Customers() {
 
   const filteredCustomers = customers.filter(c => 
     c.name.toLowerCase().includes(searchQuery.toLowerCase()) || 
-    c.phone_number.includes(searchQuery)
+    (c.phone && c.phone.includes(searchQuery))
   );
 
   return (
@@ -116,7 +116,7 @@ export default function Customers() {
                     <tr key={cust.id} className="border-b border-slate-100 last:border-0 hover:bg-slate-50/50 transition-colors">
                       <td className="p-4">
                         <div className="font-bold text-slate-800">{cust.name}</div>
-                        <div className="text-sm text-slate-500 font-mono mt-0.5">{cust.phone_number}</div>
+                        <div className="text-sm text-slate-500 font-mono mt-0.5">{cust.phone}</div>
                       </td>
                       <td className="p-4 text-center font-bold text-slate-700">{cust.totalOrders}</td>
                       <td className="p-4 text-right font-black text-brand-600">₹{cust.totalSpent.toFixed(2)}</td>

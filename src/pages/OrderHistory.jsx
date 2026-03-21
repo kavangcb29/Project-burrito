@@ -32,7 +32,7 @@ export default function OrderHistory() {
           order_items (
             quantity,
             subtotal,
-            unit_price,
+            item_price,
             menu_items ( name )
           )
         `)
@@ -74,7 +74,7 @@ export default function OrderHistory() {
         id: idx,
         name: item.menu_items?.name || 'Unknown Item',
         qty: item.quantity,
-        price: item.unit_price
+        price: item.item_price
       }))
     };
     setSelectedOrder(formatted);

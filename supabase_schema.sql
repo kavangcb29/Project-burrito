@@ -27,9 +27,12 @@ CREATE TABLE orders (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   bill_number TEXT UNIQUE NOT NULL,
   customer_id UUID REFERENCES customers(id) ON DELETE SET NULL,
-  order_date TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  subtotal NUMERIC(10, 2) NOT NULL DEFAULT 0,
+  tax NUMERIC(10, 2) NOT NULL DEFAULT 0,
   total_amount NUMERIC(10, 2) NOT NULL,
-  items_count INTEGER NOT NULL
+  payment_method TEXT NOT NULL DEFAULT 'CASH',
+  status TEXT NOT NULL DEFAULT 'COMPLETED',
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
 );
 
 -- Order Items

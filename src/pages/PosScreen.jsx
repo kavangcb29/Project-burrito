@@ -36,7 +36,7 @@ export default function PosScreen() {
     const { data, error } = await supabase
       .from('menu_items')
       .select('*')
-      .eq('is_available', true)
+      .eq('is_active', true)
       .order('category', { ascending: true })
       .order('name', { ascending: true });
 
@@ -54,7 +54,7 @@ export default function PosScreen() {
     const { data, error } = await supabase
       .from('customers')
       .select('*')
-      .eq('phone_number', phone)
+      .eq('phone', phone)
       .single();
       
     if (data) {
@@ -108,7 +108,7 @@ export default function PosScreen() {
       if (!customerId && customerPhone.length >= 10) {
         const { data: newCust, error: custErr } = await supabase
           .from('customers')
-          .insert([{ phone_number: customerPhone, name: customerName || 'Walk-in' }])
+          .insert([{ phone: customerPhone, name: customerName || 'Walk-in' }])
           .select()
           .single();
           
@@ -147,7 +147,7 @@ export default function PosScreen() {
         order_id: orderData.id,
         menu_item_id: item.id,
         quantity: item.qty,
-        unit_price: item.price,
+        item_price: item.price,
         subtotal: item.price * item.qty
       }));
 
