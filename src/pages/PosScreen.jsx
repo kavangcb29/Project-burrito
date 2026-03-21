@@ -36,7 +36,7 @@ export default function PosScreen() {
     const { data, error } = await supabase
       .from('menu_items')
       .select('*')
-      .eq('is_active', true)
+      .eq('is_available', true)
       .order('category', { ascending: true })
       .order('name', { ascending: true });
 

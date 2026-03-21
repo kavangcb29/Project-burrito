@@ -14,7 +14,7 @@ export default function MenuManagement() {
     name: '',
     category: '',
     price: '',
-    is_active: true
+    is_available: true
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -50,7 +50,7 @@ export default function MenuManagement() {
         name: '',
         category: 'Burrito',
         price: '',
-        is_active: true
+        is_available: true
       });
     }
     setIsModalOpen(true);

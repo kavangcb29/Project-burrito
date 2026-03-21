@@ -3,12 +3,12 @@ import { supabase } from '../lib/supabase';
 import { useNavigate } from 'react-router-dom';
 
 const SEED_DATA = [
-  { name: 'Classic Burrito', category: 'Burritos', price: 8.99, is_active: true },
-  { name: 'Spicy Chicken Burrito', category: 'Burritos', price: 9.99, is_active: true },
-  { name: 'Veggie Nachos', category: 'Nachos', price: 7.99, is_active: true },
-  { name: 'Loaded Beef Nachos', category: 'Nachos', price: 10.99, is_active: true },
-  { name: 'Extra Guacamole', category: 'Sides', price: 2.00, is_active: true },
-  { name: 'Soda', category: 'Drinks', price: 1.50, is_active: true },
+  { name: 'Classic Burrito', category: 'Burritos', price: 8.99, is_available: true },
+  { name: 'Spicy Chicken Burrito', category: 'Burritos', price: 9.99, is_available: true },
+  { name: 'Veggie Nachos', category: 'Nachos', price: 7.99, is_available: true },
+  { name: 'Loaded Beef Nachos', category: 'Nachos', price: 10.99, is_available: true },
+  { name: 'Extra Guacamole', category: 'Sides', price: 2.00, is_available: true },
+  { name: 'Soda', category: 'Drinks', price: 1.50, is_available: true },
 ];
 
 export default function InitialSetup() {
