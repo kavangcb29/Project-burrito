@@ -62,10 +62,6 @@ export default function ReceiptModal({ isOpen, onClose, orderDetails }) {
             <span>Subtotal</span>
             <span>₹{orderDetails.subtotal.toFixed(2)}</span>
           </div>
-          <div className="flex justify-between">
-            <span>Tax (5%)</span>
-            <span>₹{orderDetails.tax.toFixed(2)}</span>
-          </div>
         </div>
 
         <div className="flex justify-between font-bold text-base mb-6">

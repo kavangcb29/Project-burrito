@@ -94,8 +94,8 @@ export default function PosScreen() {
   };
 
   const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-  const tax = subtotal * 0.05; // Assuming 5% tax
-  const total = subtotal + tax;
+  const tax = 0;
+  const total = subtotal;
 
   const handleCheckout = async () => {
     if (cart.length === 0) return alert('Cart is empty!');
@@ -307,10 +307,6 @@ export default function PosScreen() {
             <div className="flex justify-between text-slate-500 text-sm font-medium">
               <span>Subtotal</span>
               <span className="text-slate-700">₹{subtotal.toFixed(2)}</span>
-            </div>
-            <div className="flex justify-between text-slate-500 text-sm font-medium">
-              <span>Tax (5%)</span>
-              <span className="text-slate-700">₹{tax.toFixed(2)}</span>
             </div>
             <div className="flex justify-between text-xl font-black text-slate-800 pt-3 border-t border-slate-100">
               <span>Total</span>

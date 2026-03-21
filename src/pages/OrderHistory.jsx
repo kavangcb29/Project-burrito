@@ -69,7 +69,7 @@ export default function OrderHistory() {
       customerName: order.customers?.name || 'Walk-in',
       subtotal: subtotal,
       total: order.total_amount,
-      tax: order.total_amount - subtotal,
+      tax: 0,
       items: order.order_items.map((item, idx) => ({
         id: idx,
         name: item.menu_items?.name || 'Unknown Item',
